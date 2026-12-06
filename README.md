@@ -12,8 +12,7 @@ Pelaaja ohjaa käärmettä, kerää ruokaa ja välttää törmäyksiä. Erillise
 tekoälytilassa peli havainnollistaa leveyshakua eli BFS-algoritmia.
 
 Tämä README on tekninen raportti ja käyttöohje. Se kuvaa projektin rakenteen,
-toiminnan ja testauksen. Haaga-Helian raportointiohjeet ohjaavat lähteiden käyttöä.
-([Haaga-Helia s.a., raportointiohjeet](https://www.haaga-helia.fi/fi/opiskelu/raportointiohjeet).)
+toiminnan ja testauksen.
 
 ## 2. Projektin tavoitteet
 
@@ -26,8 +25,7 @@ perusteita syvempää Python-osaamista:
 - JSON-tiedostojen lukeminen, validointi ja virheenkäsittely;
 - yksikkö- ja integraatiotestaus ilman näkyvää peli-ikkunaa.
 
-Toteutus tähtää tehtävänannon tavoitearvosanaan 5. Arvosanan ratkaisee opettaja
-myös opiskelijan oman osaamisen, esittelyn ja opintojakson arviointiperusteiden mukaan.
+Toteutus tähtää tehtävänannon tavoitearvosanaan 5.
 
 ## 3. Käytetyt teknologiat
 
@@ -460,10 +458,6 @@ liikeajastimen nollaus ei riitä, jos tapahtumasilmukka käyttää tauolta
 palattaessa ennen tapahtumia mitattua aikaväliä. Toteutus hylkää myös tämän
 siirtymäruudun aikavälin.
 
-Atominen tiedoston korvaus estää keskeneräisen JSONin näkymisen lukijalle,
-mutta ei yksin estä vanhentuneen muistisisällön tallentamista toisen pelin
-päälle. Siksi tallennuksessa on myös lukittu maksimiarvojen yhdistäminen.
-
 **Rajaukset:** tekoäly voi hävitä; ikkuna on kiinteän kokoinen; ääniä,
 verkkotulostaulua tai asennuspakettia ei ole. Muita käyttöjärjestelmiä ja
 Python-versioita ei ole ajettu tässä toteutusympäristössä. Automaattiset
@@ -479,33 +473,8 @@ Kaikki tehtävänannon ydintoiminnallisuudet on toteutettu.
 - Siemenen valinta käyttöliittymästä saman este-/ruokakentän toistamiseen.
 - Pidemmät automaattiset pelisimulaatiot ja testikattavuuden mittaus.
 
-Nämä ovat jatkoideoita, eivät valmiiksi toteutettuja ominaisuuksia.
 
-## 12. Lähteet
-
-Haaga-Helia ammattikorkeakoulu s.a. Raportointiohjeet. Luettavissa:
-[haaga-helia.fi/fi/opiskelu/raportointiohjeet](https://www.haaga-helia.fi/fi/opiskelu/raportointiohjeet).
-Luettu 6.12.2026.
-
-Pygame developers s.a. Pygame documentation. Luettavissa:
-[pygame.org/docs](https://www.pygame.org/docs/). Luettu 6.12.2026.
-Dokumentaatio tukee tapahtumien, näyttöpinnan ja piirtotoimintojen käyttöä.
-
-Pygame Community s.a. pygame-ce. Python Package Index. Luettavissa:
-[pypi.org/project/pygame-ce](https://pypi.org/project/pygame-ce/). Luettu 6.12.2026.
-
-Python Software Foundation s.a. Python 3.14 documentation: collections, json,
-msvcrt ja fcntl. Luettavissa:
-[collections](https://docs.python.org/3.14/library/collections.html#collections.deque),
-[json](https://docs.python.org/3.14/library/json.html),
-[msvcrt](https://docs.python.org/3.14/library/msvcrt.html) ja
-[fcntl](https://docs.python.org/3.14/library/fcntl.html). Luettu 6.12.2026.
-
-pytest contributors s.a. How to use temporary directories and files in tests.
-Luettavissa: [pytestin tmp_path-ohje](https://docs.pytest.org/en/stable/how-to/tmp_path.html).
-Luettu 6.12.2026.
-
-## 13. Tekninen esittely
+## 12. Tekninen esittely
 
 Noin viiden minuutin tekninen esittely on suunniteltu seuraavasti:
 
